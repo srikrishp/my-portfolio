@@ -1,0 +1,170 @@
+﻿.home-section {
+  padding: 85px 8%;
+}
+
+.home-section > h2 {
+  color: #242334;
+  font-size: 36px;
+  margin: 15px 0 25px;
+}
+
+.home-section > h2 span {
+  color: #8b5cf6;
+}
+
+.section-intro {
+  max-width: 780px;
+  color: #777487;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.about-highlights div,
+.education-card,
+.skills-card,
+.timeline-card {
+  padding: 25px;
+  border: 1px solid #eeeaf5;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.about-highlights strong,
+.about-highlights span {
+  display: block;
+}
+
+.about-highlights strong {
+  color: #8b5cf6;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.about-highlights span {
+  color: #777487;
+  font-size: 13px;
+}
+
+.experience-section,
+.skills-section {
+  background: #faf9fc;
+}
+
+.timeline {
+  display: grid;
+  gap: 20px;
+  max-width: 850px;
+}
+
+.timeline-card {
+  border-left: 4px solid #8b5cf6;
+}
+
+.timeline-date,
+.education-card > span {
+  color: #8b5cf6;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.timeline-card h3,
+.education-card h3 {
+  color: #242334;
+  font-size: 20px;
+  margin: 12px 0 7px;
+}
+
+.timeline-card h4 {
+  color: #777487;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.timeline-card > p,
+.education-card p {
+  color: #777487;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.skill-tags span {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #f1ebff;
+  color: #7041dc;
+  font-size: 12px;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.education-card small {
+  display: block;
+  color: #9995a5;
+  margin-top: 10px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.skills-card h3 {
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.skills-card .skill-tags {
+  margin-top: 0;
+}
+
+.contact-preview > p:not(.section-tag) {
+  color: #777487;
+  line-height: 1.8;
+  margin: 15px 0;
+}
+
+.contact-preview a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #8b5cf6;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+@media (max-width: 700px) {
+  .home-section {
+    padding: 60px 6%;
+  }
+
+  .home-section > h2 {
+    font-size: 29px;
+  }
+
+  .about-highlights,
+  .education-grid,
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
